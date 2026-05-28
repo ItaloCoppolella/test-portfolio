@@ -11,10 +11,6 @@ input:focus {
     background-color: aquamarine;
 }
 
-a:link {
-    background-color: red;
-}
-
-a:visited {
-    background-color: red;
+a {
+    color: deeppink;
 }
